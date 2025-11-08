@@ -1,0 +1,47 @@
+# 🐍 Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🧠 Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# 📦 Build and distribution folders
+dist/
+build/
+*.egg-info/
+*.egg
+sdist/
+develop-eggs/
+.eggs/
+
+# 🧪 Logs and checkpoints
+*.log
+.ipynb_checkpoints/
+*.csv~
+*.tmp
+
+# 🧰 IDE and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# 📈 Tkinter / Matplotlib output
+*.png
+*.pdf
+*.svg
+
+# 🔐 Sensitive or configuration files
+.env
+config.json
+
+# ⚙️ PyInstaller / packaging
+*.spec
+
+# 🚀 Miscellaneous
+__MACOSX/
